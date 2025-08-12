@@ -1,0 +1,10 @@
+streamlit>=1.33,<2
+pillow>=10.2,<11
+numpy>=1.26,<3
+pyttsx3>=2.90,<3
+pypiwin32>=223; sys_platform == "win32"
+
+paddleocr==2.7.0.3
+# Choose correct PaddlePaddle for your OS/GPU:
+paddlepaddle==2.6.1; sys_platform != "win32"
+# On Windows, install the proper wheel separately (see note below)
